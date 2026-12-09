@@ -1,9 +1,9 @@
 {
- "trade_date": "2026-12-08",
- "updated_at": "2026-12-08 06:32:53",
- "total_scanned": 784,
- "skipped": "流动性差 15 只",
- "elapsed": 194.7,
+ "trade_date": "2026-12-10",
+ "updated_at": "2026-12-10 07:57:37",
+ "total_scanned": 732,
+ "skipped": "流动性差 19 只",
+ "elapsed": 208.3,
  "params": {
   "n_break": 3,
   "m_enter": 7,
@@ -14,6 +14,25 @@
   "min_amount_yi": 0.5,
   "exclude_st": true
  },
- "signals": [],
+ "signals": [
+  {
+   "t0_date": "2026-12-02",
+   "P": 11.34,
+   "break_date": "2026-12-04",
+   "break_low": 10.45,
+   "days_after_break": 3,
+   "vol_ratio_ma5": 1.12,
+   "vol_ratio_ma10": 1.68,
+   "vol_vs_t0": 1.67,
+   "t0_pct": 9.97,
+   "close": 12.05,
+   "pct_today": 2.29,
+   "t0_yizi": false,
+   "code": "603711",
+   "name": "香飘飘",
+   "price": 12.05,
+   "amount_yi": 3.76
+  }
+ ],
  "pushed": true
 }
