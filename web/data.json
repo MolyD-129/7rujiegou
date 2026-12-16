@@ -1,9 +1,9 @@
 {
- "trade_date": "2026-12-15",
- "updated_at": "2026-12-15 14:15:26",
- "total_scanned": 846,
+ "trade_date": "2026-12-16",
+ "updated_at": "2026-12-16 12:11:44",
+ "total_scanned": 831,
  "skipped": "流动性差 22 只",
- "elapsed": 372.4,
+ "elapsed": 283.9,
  "params": {
   "n_break": 3,
   "m_enter": 7,
