@@ -1,9 +1,9 @@
 {
- "trade_date": "2026-12-17",
- "updated_at": "2026-12-17 23:42:13",
- "total_scanned": 665,
- "skipped": "流动性差 8 只",
- "elapsed": 275.2,
+ "trade_date": "2026-12-18",
+ "updated_at": "2026-12-18 23:40:01",
+ "total_scanned": 678,
+ "skipped": "流动性差 12 只",
+ "elapsed": 223.4,
  "params": {
   "n_break": 3,
   "m_enter": 7,
@@ -14,25 +14,6 @@
   "min_amount_yi": 0.5,
   "exclude_st": true
  },
- "signals": [
-  {
-   "t0_date": "2026-12-14",
-   "P": 21.0,
-   "break_date": "2026-12-15",
-   "break_low": 19.99,
-   "days_after_break": 2,
-   "vol_ratio_ma5": 1.13,
-   "vol_ratio_ma10": 1.35,
-   "vol_vs_t0": 1.65,
-   "t0_pct": 10.02,
-   "close": 21.23,
-   "pct_today": 5.46,
-   "t0_yizi": false,
-   "code": "001201",
-   "name": "东瑞股份",
-   "price": 21.23,
-   "amount_yi": 3.87
-  }
- ],
+ "signals": [],
  "pushed": true
 }
