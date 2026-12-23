@@ -1,9 +1,9 @@
 {
  "trade_date": "2026-12-24",
- "updated_at": "2026-12-24 00:20:48",
- "total_scanned": 454,
- "skipped": "流动性差 6 只",
- "elapsed": 141.3,
+ "updated_at": "2026-12-24 01:43:31",
+ "total_scanned": 465,
+ "skipped": "流动性差 0 只",
+ "elapsed": 170.8,
  "params": {
   "n_break": 3,
   "m_enter": 7,
@@ -14,25 +14,6 @@
   "min_amount_yi": 0.5,
   "exclude_st": true
  },
- "signals": [
-  {
-   "t0_date": "2026-12-21",
-   "P": 9.86,
-   "break_date": "2026-12-22",
-   "break_low": 9.65,
-   "days_after_break": 1,
-   "vol_ratio_ma5": 1.35,
-   "vol_ratio_ma10": 2.28,
-   "vol_vs_t0": 0.84,
-   "t0_pct": 9.99,
-   "close": 9.89,
-   "pct_today": 0.61,
-   "t0_yizi": false,
-   "code": "600650",
-   "name": "锦江在线",
-   "price": 9.89,
-   "amount_yi": 1.35
-  }
- ],
+ "signals": [],
  "pushed": true
 }
