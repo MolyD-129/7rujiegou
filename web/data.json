@@ -1,9 +1,9 @@
 {
- "trade_date": "2026-12-31",
- "updated_at": "2026-12-31 02:13:00",
- "total_scanned": 397,
- "skipped": "流动性差 15 只",
- "elapsed": 100.6,
+ "trade_date": "2027-01-02",
+ "updated_at": "2027-01-02 01:09:22",
+ "total_scanned": 434,
+ "skipped": "流动性差 8 只",
+ "elapsed": 159.6,
  "params": {
   "n_break": 3,
   "m_enter": 7,
@@ -14,6 +14,25 @@
   "min_amount_yi": 0.5,
   "exclude_st": true
  },
- "signals": [],
+ "signals": [
+  {
+   "t0_date": "2026-12-29",
+   "P": 8.33,
+   "break_date": "2026-12-30",
+   "break_low": 7.85,
+   "days_after_break": 1,
+   "vol_ratio_ma5": 1.33,
+   "vol_ratio_ma10": 1.7,
+   "vol_vs_t0": 1.34,
+   "t0_pct": 9.96,
+   "close": 8.47,
+   "pct_today": 2.29,
+   "t0_yizi": false,
+   "code": "002520",
+   "name": "日发精机",
+   "price": 8.47,
+   "amount_yi": 16.14
+  }
+ ],
  "pushed": true
 }
